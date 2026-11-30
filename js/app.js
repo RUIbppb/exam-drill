@@ -22,7 +22,7 @@
 var PQApp = (function () {
   'use strict';
 
-  var APP_VERSION = 'v2.19';
+  var APP_VERSION = 'v2.20';
 
   function $(id) { return document.getElementById(id); }
 
@@ -163,6 +163,7 @@ var PQApp = (function () {
     questionStem: $('question-stem'),
     optionList: $('option-list'),
     resultBox: $('result-box'),
+    topicBox: $('topic-box'),
     afterAnswer: $('after-answer'),
     askAiBtn: $('ask-ai-btn'),
     staleBtn: $('stale-btn'),
@@ -954,7 +955,63 @@ var PQApp = (function () {
     if (stale) {
       el.resultBox.appendChild(makeEl('span', 'result-sub', '提醒：' + stale.text + '，請以現行法條原文為準。'));
     }
+    renderTopicStats(question);
     renderLawLinks(question);
+  }
+
+  /*
+   * 「這題的考點」：這個考點考過幾次、在你正在刷的這一科考幾次、最近哪一年。
+   *
+   * 【為什麼值得做】答完題只知道對錯，不知道這個考點值不值得花時間。
+   * 一個考點二十年考 169 次，跟二十年考 2 次，讀書順序完全不同。
+   *
+   * 【為什麼這一段不會錯】統計是建置時從題庫直接數出來的，不是 AI 寫的，
+   * 而且建置有硬性檢核會重數一遍對答案。跟 AI 詳解完全是兩回事。
+   *
+   * 【為什麼不挑一個「主要考點」】標籤的順序是照對照表排的，不是照重要性，
+   * 硬挑第一個當主要考點會騙人。所以全部列出來，由他自己看。
+   */
+  function renderTopicStats(question) {
+    var box = el.topicBox;
+    if (!box) return;
+    box.textContent = '';
+    box.classList.add('hidden');
+
+    var stats = state.index && state.index.topicStats;
+    var topics = (question.topics || []).filter(function (name) {
+      return stats && stats[name];
+    });
+    if (!stats || topics.length === 0) return;
+
+    // 題數少的排前面：越少見的考點，講出來越有資訊量
+    topics = topics.slice().sort(function (a, b) {
+      return stats[a].total - stats[b].total;
+    });
+
+    box.appendChild(makeEl('p', 'topic-title', '這題的考點'));
+    topics.forEach(function (name) {
+      var item = stats[name];
+      var line = makeEl('p', 'topic-line');
+      line.appendChild(makeEl('span', 'topic-name', name));
+
+      var here = item.bySubject[question.subject] || 0;
+      var parts = [];
+      if (here) parts.push('「' + question.subject + '」考過 ' + here + ' 次');
+      parts.push('全部科目合計 ' + item.total + ' 次');
+      if (item.latest) parts.push('最近 ' + item.latest + ' 年');
+      line.appendChild(makeEl('span', 'topic-stat', parts.join('・')));
+
+      if (item.total < 5) {
+        line.appendChild(makeEl('span', 'topic-stat', '（題數少，參考就好）'));
+      }
+      box.appendChild(line);
+    });
+
+    var details = (question.topicDetails || []).slice(0, 6);
+    if (details.length) {
+      box.appendChild(makeEl('p', 'topic-detail', '細項：' + details.join('、')));
+    }
+    box.classList.remove('hidden');
   }
 
   /**

@@ -1346,3 +1346,48 @@ input[type="search"] {
   padding: 0.25rem 0.6rem;
   display: inline-block;
 }
+
+/* 這題的考點：答完題之後顯示，讓他判斷這個考點值不值得花時間 */
+.topic-box {
+  margin-top: 0.9rem;
+  padding: 0.8rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.topic-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+.topic-line {
+  margin: 0 0 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.6rem;
+}
+
+.topic-line:last-of-type { margin-bottom: 0; }
+
+.topic-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.topic-stat {
+  font-size: 0.8rem;
+  color: var(--text-sub);
+}
+
+.topic-detail {
+  margin: 0.6rem 0 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
