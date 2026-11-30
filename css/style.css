@@ -34,6 +34,10 @@
   --warn-bg: #F7F1E3;
   --warn-border: #E3D5B8;
   --btn-on-accent: #FDFCFA; /* 主要按鈕上的字（配 --accent 底色） */
+  --bar-bg: rgba(250, 248, 244, 0.97); /* 底部操作列的底色（會蓋住內容，要夠不透明） */
+  --faint-bg: #F6F4F0;      /* 標籤、進度條這種很淡的底 */
+  --faint-text: #A9A29A;    /* 最次要的小字 */
+  --overlay: rgba(56, 52, 47, 0.35); /* 對話框後面的遮罩 */
   --subtle-bg: #F4F1EC;     /* 停用、次要區塊的淺底 */
   --inset-bg: #F6F4F0;      /* 內嵌說明區塊的淺底 */
   --radius: 6px;
@@ -579,7 +583,7 @@ button:disabled {
   margin: 0.9rem 0 0;
   font-size: 0.72rem;
   letter-spacing: 0.03em;
-  color: #A9A29A;
+  color: var(--faint-text);
 }
 
 /* 固定在畫面底部的操作列，手機單手好按 */
@@ -588,8 +592,10 @@ button:disabled {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(250, 248, 244, 0.97);
-  border-top: 1px solid var(--border);
+  background: var(--bar-bg);
+  /* 上緣用強調色的棕，不要用一般邊框色——這條線是內容與操作區的分界，
+     要看得出來才不會像一塊浮在那裡的白板 */
+  border-top: 1px solid var(--accent);
   padding: 0.7rem 1.1rem calc(0.7rem + var(--safe-bottom));
 }
 
@@ -657,7 +663,7 @@ button:disabled {
 
 .tag-box {
   color: var(--text-sub);
-  background: #f6f4f0;
+  background: var(--faint-bg);
 }
 
 .tag-demo {
@@ -680,7 +686,7 @@ button:disabled {
   border: 1px solid var(--border);
   border-left: 3px solid var(--border-strong);
   border-radius: var(--radius);
-  background: #faf9f6;
+  background: var(--faint-bg);
 }
 
 .ai-box.ai-ready {
@@ -750,7 +756,7 @@ button:disabled {
 }
 
 .qnav-now {
-  color: #fdfcfa;
+  color: var(--btn-on-accent);
   background: var(--accent);
   border-color: var(--accent);
 }
@@ -811,7 +817,7 @@ button:disabled {
 
 .review-blank {
   color: var(--text-sub);
-  background: #f2efe9;
+  background: var(--faint-bg);
 }
 
 .review-stem {
@@ -833,7 +839,7 @@ button:disabled {
 .review-qid {
   margin: 0.3rem 0 0;
   font-size: 0.74rem;
-  color: #a9a29a;
+  color: var(--faint-text);
 }
 
 /* ---------- 申論題 ---------- */
@@ -900,7 +906,7 @@ input:focus-visible {
   align-items: center;
   justify-content: center;
   padding: 1.2rem;
-  background: rgba(56, 52, 47, 0.35);
+  background: var(--overlay);
   z-index: 50;
 }
 
@@ -1109,7 +1115,7 @@ input[type="search"] {
 .stat-bar {
   height: 6px;
   margin-bottom: 0.4rem;
-  background: #efebe4;
+  background: var(--faint-bg);
   border-radius: 999px;
   overflow: hidden;
 }
@@ -1268,6 +1274,10 @@ input[type="search"] {
     --btn-on-accent: #FDFCFA;
     --subtle-bg: #2C2926;
     --inset-bg: #2A2724;
+    --bar-bg: rgba(27, 25, 23, 0.97);
+    --faint-bg: #2A2724;
+    --faint-text: #8C857B;
+    --overlay: rgba(0, 0, 0, 0.55);
     --ok: #8FB392;
     --ok-bg: #232B24;
     --ng: #D4918A;
@@ -1293,6 +1303,10 @@ input[type="search"] {
   --btn-on-accent: #FDFCFA;
   --subtle-bg: #2C2926;
   --inset-bg: #2A2724;
+  --bar-bg: rgba(27, 25, 23, 0.97);
+  --faint-bg: #2A2724;
+  --faint-text: #8C857B;
+  --overlay: rgba(0, 0, 0, 0.55);
   --ok: #8FB392;
   --ok-bg: #232B24;
   --ng: #D4918A;
@@ -1322,12 +1336,16 @@ input[type="search"] {
     padding: 2rem 1.6rem 2.6rem;
   }
 
+  /* 底部操作列的內容要跟版面一樣寬，不然按鈕會縮在中間一條 */
+  .bottom-inner { max-width: 52rem; }
+
   /* 選項在大螢幕上不用撐到跟題目一樣寬才好讀，但也不要太窄 */
   .option { min-height: 56px; }
 }
 
 @media (min-width: 1500px) {
   .page { max-width: 58rem; }
+  .bottom-inner { max-width: 58rem; }
 }
 
 /* 手冊裡「最近修正」的點：考題最愛考這些，要一眼看得到 */

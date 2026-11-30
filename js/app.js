@@ -22,7 +22,7 @@
 var PQApp = (function () {
   'use strict';
 
-  var APP_VERSION = 'v2.20';
+  var APP_VERSION = 'v2.21';
 
   function $(id) { return document.getElementById(id); }
 
