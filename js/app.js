@@ -22,7 +22,7 @@
 var PQApp = (function () {
   'use strict';
 
-  var APP_VERSION = 'v2.21';
+  var APP_VERSION = 'v2.22';
 
   function $(id) { return document.getElementById(id); }
 
@@ -164,6 +164,7 @@ var PQApp = (function () {
     optionList: $('option-list'),
     resultBox: $('result-box'),
     topicBox: $('topic-box'),
+    explainBox: $('explain-box'),
     afterAnswer: $('after-answer'),
     askAiBtn: $('ask-ai-btn'),
     staleBtn: $('stale-btn'),
@@ -572,6 +573,11 @@ var PQApp = (function () {
     el.startBtn.disabled = true;
     el.poolInfo.textContent = '正在載入題庫…';
 
+    // 解析跟題庫一起載，載不到也不影響刷題
+    PQBank.loadExplains(code).then(function (table) {
+      if (!isStale()) state.explains = table;
+    }).catch(function () { state.explains = {}; });
+
     return PQBank.loadSubject(code).then(function (subject) {
       if (isStale()) return;
       state.subject = subject;
@@ -955,8 +961,88 @@ var PQApp = (function () {
     if (stale) {
       el.resultBox.appendChild(makeEl('span', 'result-sub', '提醒：' + stale.text + '，請以現行法條原文為準。'));
     }
+    renderWrittenExplain(question);
     renderTopicStats(question);
     renderLawLinks(question);
+  }
+
+  /*
+   * 事先寫好的逐選項解析。
+   *
+   * 跟「問 AI 為什麼」不一樣：這一份是建置時就寫好、檢查過、而且每個引用的
+   * 條號都被 cite_check 拿去跟法條原文對過答案的，所以離線看得到、不用花錢、
+   * 也不會每次問都講得不一樣。沒寫到的題目才需要按「問 AI 為什麼」。
+   *
+   * 條號驗證的結果也要顯示出來。驗過的就標「條號已核對」，有疑慮的要講明白——
+   * 不講的話等於要他把沒驗過的東西當成驗過的來背。
+   */
+  /*
+   * 解析裡用 **這樣** 標重點。不要用 innerHTML 塞——解析是資料，
+   * 哪天改成機器生成的就等於讓外部內容直接寫 HTML。改成自己切開、
+   * 用 DOM 節點組起來，標記只認粗體一種，其餘原樣當文字。
+   */
+  function appendRich(node, text) {
+    String(text || '').split(/(\*\*[^*]+\*\*)/).forEach(function (piece) {
+      if (!piece) return;
+      if (piece.length > 4 && piece.slice(0, 2) === '**' && piece.slice(-2) === '**') {
+        node.appendChild(makeEl('strong', '', piece.slice(2, -2)));
+      } else {
+        node.appendChild(document.createTextNode(piece));
+      }
+    });
+    return node;
+  }
+
+  function renderWrittenExplain(question) {
+    var box = el.explainBox;
+    if (!box) return;
+    box.textContent = '';
+    box.classList.add('hidden');
+
+    var entry = state.explains && state.explains[question.id];
+    if (!entry) return;
+
+    box.appendChild(makeEl('p', 'explain-head', '逐選項解析'));
+    appendRich(box.appendChild(makeEl('p', 'explain-verdict')), entry.verdict || '');
+
+    var correct = {};
+    (question.answers || []).forEach(function (group) {
+      (group || []).forEach(function (letter) { correct[letter] = true; });
+    });
+
+    Object.keys(entry.options || {}).sort().forEach(function (letter) {
+      var item = makeEl('div', 'explain-item' + (correct[letter] ? ' explain-right' : ''));
+      var head = makeEl('p', 'explain-opt');
+      head.appendChild(makeEl('span', 'explain-letter', letter));
+      head.appendChild(makeEl('span', 'explain-tag' + (correct[letter] ? ' tag-right' : ''),
+        correct[letter] ? '正解' : '不選這個'));
+      item.appendChild(head);
+      appendRich(item.appendChild(makeEl('p', 'explain-text')), entry.options[letter]);
+      box.appendChild(item);
+    });
+
+    if (entry.note) {
+      box.appendChild(makeEl('p', 'explain-note', entry.note));
+    }
+
+    var bad = (entry.cites || []).filter(function (c) { return c.level !== 'ok'; });
+    if ((entry.cites || []).length) {
+      var line = bad.length === 0
+        ? '條號已核對：' + entry.citeSummary + '（都跟法條原文對得上）'
+        : '條號核對：' + entry.citeSummary + '——標示的部分請自行翻法條確認';
+      box.appendChild(makeEl('p', 'explain-cite' + (bad.length ? ' explain-cite-warn' : ''), line));
+      bad.forEach(function (c) {
+        box.appendChild(makeEl('p', 'explain-cite explain-cite-warn',
+          '　' + c.cite + '：' + c.reason));
+      });
+    }
+    // 這份解析是人寫的、條號核對過的，不能套 AI 詳解那句免責——
+    // 講錯來源會讓他誤判該不該相信這段內容。
+    box.appendChild(makeEl('p', 'explain-note',
+      entry.source === '手寫'
+        ? '這則解析已核對引用的條號，但法規會修正，仍請以法條原文為準。'
+        : '這則解析由 AI 生成並核對過條號，可能有誤，請以法條原文為準。'));
+    box.classList.remove('hidden');
   }
 
   /*

@@ -1409,3 +1409,94 @@ input[type="search"] {
   font-size: 0.78rem;
   color: var(--text-muted);
 }
+
+/* 事先寫好的逐選項解析 */
+.explain-box {
+  margin-top: 0.9rem;
+  padding: 0.9rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.explain-head {
+  margin: 0 0 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-sub);
+}
+
+.explain-verdict {
+  margin: 0 0 0.8rem;
+  font-size: 0.92rem;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.explain-item {
+  padding: 0.6rem 0.7rem;
+  margin-bottom: 0.5rem;
+  background: var(--faint-bg);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--border-strong);
+}
+
+/* 正解那一項要一眼認得出來 */
+.explain-right {
+  background: var(--ok-bg);
+  border-left-color: var(--ok);
+}
+
+.explain-opt {
+  margin: 0 0 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.explain-letter {
+  width: 1.5rem;
+  height: 1.5rem;
+  line-height: 1.5rem;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 3px;
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.explain-tag {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.explain-tag.tag-right {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.explain-text {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.85;
+  color: var(--text-sub);
+}
+
+.explain-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* 條號核對結果：驗過就低調，有疑慮要看得見 */
+.explain-cite {
+  margin: 0.5rem 0 0;
+  font-size: 0.76rem;
+  color: var(--ok);
+}
+
+.explain-cite-warn {
+  color: var(--warn);
+  font-weight: 600;
+}

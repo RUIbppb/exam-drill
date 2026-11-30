@@ -472,6 +472,37 @@ var PQBank = (function () {
 
   /* ---------- 法條速查 ---------- */
 
+  /* ---------- 逐選項解析 ---------- */
+
+  var explainCache = {};
+
+  /**
+   * 載入某一科的逐選項解析。
+   *
+   * 這一科沒有解析就回空的，不要讓它變成錯誤——解析是慢慢補上去的，
+   * 補到哪一科就有哪一科，沒有的科目照樣要能正常刷題。
+   */
+  function loadExplains(code) {
+    if (explainCache[code]) return Promise.resolve(explainCache[code]);
+    return loadIndex().then(function (index) {
+      var covered = (index && index.explains) || {};
+      if (!covered[code]) {
+        explainCache[code] = {};
+        return explainCache[code];
+      }
+      var url = DATA_DIR + 'explain-' + code + '.json?v=' +
+        encodeURIComponent(index.version || '0');
+      return fetchJson(url, '「' + code + '」的解析').then(function (data) {
+        explainCache[code] = (data && data['解析']) || {};
+        return explainCache[code];
+      }).catch(function () {
+        // 解析抓不到不影響刷題，安靜退回沒有解析
+        explainCache[code] = {};
+        return explainCache[code];
+      });
+    });
+  }
+
   var LAW_DIR = './data/laws/';
   var lawIndexCache = null;
   var lawCache = {};
@@ -778,6 +809,7 @@ var PQBank = (function () {
     loadEssayQuestions: loadEssayQuestions,
     loadLawIndex: loadLawIndex,
     lawCatalog: lawCatalog,
+    loadExplains: loadExplains,
     loadLaw: loadLaw,
     offlineStatus: offlineStatus,
     warmOfflineCache: warmOfflineCache,
