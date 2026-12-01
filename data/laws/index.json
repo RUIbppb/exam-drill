@@ -341,6 +341,54 @@
    "modified": "115-08-17",
    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012"
   },
+  "hooligan-act": {
+   "name": "檢肅流氓條例",
+   "file": "hooligan-act.json",
+   "category": "刑事法",
+   "articles": 27,
+   "modified": "98-01-21",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080051"
+  },
+  "telecom-management-act": {
+   "name": "電信管理法",
+   "file": "telecom-management-act.json",
+   "category": "其他",
+   "articles": 96,
+   "modified": "115-08-05",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060111"
+  },
+  "national-security-act": {
+   "name": "國家安全法",
+   "file": "national-security-act.json",
+   "category": "其他",
+   "articles": 20,
+   "modified": "111-06-08",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030028"
+  },
+  "police-act-rules": {
+   "name": "警察法施行細則",
+   "file": "police-act-rules.json",
+   "category": "警察法規",
+   "articles": 16,
+   "modified": "89-11-22",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080002"
+  },
+  "police-weapon-permit-rules": {
+   "name": "警械許可定製售賣持有管理辦法",
+   "file": "police-weapon-permit-rules.json",
+   "category": "警察法規",
+   "articles": 17,
+   "modified": "97-08-22",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080046"
+  },
+  "communication-protection-rules": {
+   "name": "通訊保障及監察法施行細則",
+   "file": "communication-protection-rules.json",
+   "category": "刑事法",
+   "articles": 41,
+   "modified": "114-02-08",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060053"
+  },
   "police-investigation-manual": {
    "name": "警察偵查犯罪手冊",
    "file": "police-investigation-manual.json",
@@ -348,7 +396,7 @@
    "articles": 290,
    "modified": "114-12-11",
    "url": "",
-   "versionNote": "本檔已含 114-12-11 之後的最新一次修正，但檔案未載明該次修正的施行日期",
+   "versionNote": "114-12-11 修正（這一份 PDF 不是法規資料庫的列印件，頁尾沒有版本欄位，日期以修正總說明與多方資料為準）",
    "amendedCount": 10
   },
   "forensic-manual": {
@@ -356,9 +404,9 @@
    "file": "forensic-manual.json",
    "category": "警政署手冊",
    "articles": 72,
-   "modified": "103-03-11",
+   "modified": "114-07-11",
    "url": "",
-   "versionNote": "本檔已含 103-03-11 之後的最新一次修正（配合刑事警察局組織改造、增訂國民法官法案件檢核事項等），但檔案未載明該次修正的施行日期",
+   "versionNote": "法規資料庫列印件頁尾載明「修正日期：民國 114 年 07 月 11 日」。這是最近一次大修，配合刑事警察局組織改造、增訂國民法官法案件檢核事項",
    "amendedCount": 15
   },
   "fingerprint-manual": {
@@ -366,9 +414,9 @@
    "file": "fingerprint-manual.json",
    "category": "警政署手冊",
    "articles": 38,
-   "modified": "",
+   "modified": "109-06-23",
    "url": "",
-   "versionNote": "檔案未載明修正日期",
+   "versionNote": "法規資料庫列印件頁尾載明「修正日期：民國 109 年 06 月 23 日」",
    "amendedCount": 0
   },
   "digital-evidence-manual": {
@@ -376,25 +424,17 @@
    "file": "digital-evidence-manual.json",
    "category": "警政署手冊",
    "articles": 10,
-   "modified": "",
+   "modified": "102-10-24",
    "url": "",
-   "versionNote": "檔案未載明修正日期",
+   "versionNote": "法規資料庫列印件頁尾載明「公發布／函頒日期：民國 102 年 10 月 24 日」。這本是訂頒後未再修正，不是沒查到日期",
    "amendedCount": 0
   }
  },
  "暫時不收": [
   {
-   "法規名稱": "警察法施行細則",
-   "原因": "施行細則是命令層級，不在 https://law.moj.gov.tw/api/Ch/Law/JSON 這一包裡，要另外抓 https://law.moj.gov.tw/api/Ch/Order/JSON（命令層級，檔案大得多）。2026-10-10 決定先不收。"
-  },
-  {
-   "法規名稱": "通訊保障及監察法施行細則",
-   "原因": "同上，命令層級，要抓另一個端點。"
-  },
-  {
-   "法規名稱": "警察偵查犯罪手冊",
-   "原因": "這是警政署的行政規則，不是法規，法規資料庫裡沒有。犯罪偵查學很愛考，但只能靠人工整理。"
+   "法規名稱": "警察勤務條例施行細則",
+   "原因": "命令那一包（https://law.moj.gov.tw/api/Ch/Order/JSON）裡查不到這部，可能根本沒有這個細則。2026-12-01 查證。"
   }
  ],
- "版本": "laws-513504846dfe"
+ "版本": "laws-0025bd6556a8"
 }

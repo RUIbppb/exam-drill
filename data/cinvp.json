@@ -9514,7 +9514,7 @@
    "detail": [
     {
      "law": "檢肅流氓條例",
-     "lawCode": "",
+     "lawCode": "hooligan-act",
      "modifiedAfter": [],
      "abandoned": true,
      "matched": "關鍵詞",
@@ -10711,7 +10711,7 @@
    "detail": [
     {
      "law": "電信管理法",
-     "lawCode": "",
+     "lawCode": "telecom-management-act",
      "modifiedAfter": [
       "115-08-05"
      ],

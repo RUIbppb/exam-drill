@@ -15076,7 +15076,7 @@
     },
     {
      "law": "電信管理法",
-     "lawCode": "",
+     "lawCode": "telecom-management-act",
      "modifiedAfter": [
       "108-06-26",
       "112-06-28",
@@ -19561,7 +19561,7 @@
     },
     {
      "law": "電信管理法",
-     "lawCode": "",
+     "lawCode": "telecom-management-act",
      "modifiedAfter": [
       "108-06-26",
       "112-06-28",
@@ -27741,7 +27741,7 @@
    "detail": [
     {
      "law": "檢肅流氓條例",
-     "lawCode": "",
+     "lawCode": "hooligan-act",
      "modifiedAfter": [],
      "abandoned": true,
      "matched": "名稱",

@@ -16247,10 +16247,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "組織犯罪與治安顧慮"
+   "犯罪心理學"
   ],
   "topicDetails": [
-   "幫派調查"
+   "監禁與矯治心理"
   ]
  },
  {
@@ -16940,16 +16940,9 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "財產犯罪",
-   "人身犯罪",
-   "警察人事與風紀",
    "犯罪心理學"
   ],
-  "topicDetails": [
-   "竊盜與加重竊盜",
-   "殺人罪",
-   "考核獎懲與停職免職"
-  ]
+  "topicDetails": []
  },
  {
   "id": "cpu2-115-cinv-24",
@@ -23259,7 +23252,7 @@
     },
     {
      "law": "電信管理法",
-     "lawCode": "",
+     "lawCode": "telecom-management-act",
      "modifiedAfter": [
       "108-06-26",
       "112-06-28",
@@ -31664,7 +31657,7 @@
     },
     {
      "law": "電信管理法",
-     "lawCode": "",
+     "lawCode": "telecom-management-act",
      "modifiedAfter": [
       "108-06-26",
       "112-06-28",
