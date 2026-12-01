@@ -22,7 +22,7 @@
 var PQApp = (function () {
   'use strict';
 
-  var APP_VERSION = 'v2.26';
+  var APP_VERSION = 'v2.27';
 
   function $(id) { return document.getElementById(id); }
 
@@ -755,14 +755,33 @@ var PQApp = (function () {
 
     el.questionStem.textContent = question.stem || '（這一題沒有題幹）';
     el.questionId.textContent = '題號 ' + (question.id || '不明');
+    clearAnswerArea();
+
+    renderOptions(question);
+    renderActionButton();
+  }
+
+  /*
+   * 換題時把「答完才會出現的東西」全部收乾淨。
+   *
+   * 這裡集中成一個函式是有原因的：原本是在 renderQuestion 裡一個一個手動清，
+   * 後來加了逐選項解析與考點統計兩塊，忘了跟著加，結果上一題的解析會留在
+   * 下一題的畫面上（等於先給答案）。以後再加新區塊，只要記得加到這裡。
+   */
+  function clearAnswerArea() {
     el.resultBox.textContent = '';
     el.resultBox.className = '';
     el.afterAnswer.classList.add('hidden');
     el.aiBox.classList.add('hidden');
     el.aiBox.textContent = '';
-
-    renderOptions(question);
-    renderActionButton();
+    if (el.explainBox) {
+      el.explainBox.textContent = '';
+      el.explainBox.classList.add('hidden');
+    }
+    if (el.topicBox) {
+      el.topicBox.textContent = '';
+      el.topicBox.classList.add('hidden');
+    }
   }
 
   function renderScore() {
