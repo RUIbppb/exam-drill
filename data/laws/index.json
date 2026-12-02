@@ -1,7 +1,7 @@
 {
  "說明": "法條原文清單。由 建置/建置題庫.py 產生，請勿手動修改。要收哪幾部法規、代號叫什麼，改 研究/法規條文清單.json。",
  "資料來源": "全國法規資料庫（法務部） https://law.moj.gov.tw/",
- "官方更新日期": "2026/11/13 上午 12:00:00",
+ "官方更新日期": "2026/11/20 上午 12:00:00",
  "maker": "製作人Rui",
  "分類順序": [
   "憲法類",
@@ -138,7 +138,7 @@
    "file": "criminal-code.json",
    "category": "刑事法",
    "articles": 422,
-   "modified": "115-07-22",
+   "modified": "115-11-20",
    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001"
   },
   "criminal-procedure": {
@@ -389,6 +389,94 @@
    "modified": "114-02-08",
    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060053"
   },
+  "som-case-rules": {
+   "name": "違反社會秩序維護法案件處理辦法",
+   "file": "som-case-rules.json",
+   "category": "警察法規",
+   "articles": 65,
+   "modified": "109-11-16",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080070"
+  },
+  "weapon-compensation-rules": {
+   "name": "警械使用事件補償辦法",
+   "file": "weapon-compensation-rules.json",
+   "category": "警察法規",
+   "articles": 22,
+   "modified": "112-04-19",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080219"
+  },
+  "weapon-review-panel-rules": {
+   "name": "警械使用調查小組組織及運作辦法",
+   "file": "weapon-review-panel-rules.json",
+   "category": "警察法規",
+   "articles": 18,
+   "modified": "112-04-19",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080218"
+  },
+  "security-concern-visit-rules": {
+   "name": "治安顧慮人口查訪辦法",
+   "file": "security-concern-visit-rules.json",
+   "category": "警察法規",
+   "articles": 10,
+   "modified": "112-03-30",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080147"
+  },
+  "police-personnel-rules": {
+   "name": "警察人員人事條例施行細則",
+   "file": "police-personnel-rules.json",
+   "category": "警察法規",
+   "articles": 21,
+   "modified": "113-09-12",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020006"
+  },
+  "police-weapon-depot-rules": {
+   "name": "各級警察機關學校武器彈藥統籌調配辦法",
+   "file": "police-weapon-depot-rules.json",
+   "category": "警察法規",
+   "articles": 8,
+   "modified": "108-06-04",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080043"
+  },
+  "police-further-education-rules": {
+   "name": "警察人員進修及深造教育實施辦法",
+   "file": "police-further-education-rules.json",
+   "category": "警察法規",
+   "articles": 10,
+   "modified": "114-09-26",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080050"
+  },
+  "campus-guard-weapon-rules": {
+   "name": "駐衛警察使用警械管理辦法",
+   "file": "campus-guard-weapon-rules.json",
+   "category": "警察法規",
+   "articles": 11,
+   "modified": "91-11-13",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080053"
+  },
+  "local-government-act": {
+   "name": "地方制度法",
+   "file": "local-government-act.json",
+   "category": "憲法類",
+   "articles": 107,
+   "modified": "114-12-03",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003"
+  },
+  "coast-guard-weapon-act": {
+   "name": "海岸巡防機關器械使用條例",
+   "file": "coast-guard-weapon-act.json",
+   "category": "警察法規",
+   "articles": 19,
+   "modified": "112-05-17",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0090010"
+  },
+  "judicial-police-act": {
+   "name": "調度司法警察條例",
+   "file": "judicial-police-act.json",
+   "category": "偵查相關",
+   "articles": 14,
+   "modified": "69-07-04",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030006"
+  },
   "police-investigation-manual": {
    "name": "警察偵查犯罪手冊",
    "file": "police-investigation-manual.json",
@@ -436,5 +524,5 @@
    "原因": "命令那一包（https://law.moj.gov.tw/api/Ch/Order/JSON）裡查不到這部，可能根本沒有這個細則。2026-12-01 查證。"
   }
  ],
- "版本": "laws-0025bd6556a8"
+ "版本": "laws-22345964b202"
 }

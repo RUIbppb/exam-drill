@@ -1,14 +1,14 @@
 {
- "version": "build-0064d50dcb93",
+ "version": "build-1dc9f642a11a",
  "maker": "製作人Rui",
  "note": "由 建置/建置題庫.py 產生，請勿手動修改",
  "lawDataSource": "法條時效判定之法規沿革資料來源：全國法規資料庫（法務部） https://law.moj.gov.tw/",
- "lawDataUpdatedAt": "2026/11/13 上午 12:00:00",
+ "lawDataUpdatedAt": "2026/11/20 上午 12:00:00",
  "laws": {
   "file": "laws/index.json",
-  "count": 51,
-  "articles": 3975,
-  "version": "laws-0025bd6556a8"
+  "count": 62,
+  "articles": 4280,
+  "version": "laws-22345964b202"
  },
  "topics": {
   "note": "主題標籤的題數。一題可能掛多個主題，所以加起來會大於總題數。標籤規則見 研究/主題標籤表.json，侷限見 建置/品質報告.md 第八節。",
@@ -2285,7 +2285,7 @@
   "cinv": 61,
   "clawp": 2,
   "forens": 1,
-  "plaw": 151
+  "plaw": 226
  },
  "contentFixedIds": [
   "cpu-113-chconst-02",

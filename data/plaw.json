@@ -1642,7 +1642,8 @@
    "level": "中",
    "laws": [
     "社會秩序維護法",
-    "警械使用條例"
+    "警械使用條例",
+    "道路交通管理處罰條例"
    ],
    "detail": [
     {
@@ -1671,6 +1672,26 @@
      "matched": "名稱",
      "level": "中",
      "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 11,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -2195,9 +2216,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "低",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "低",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 29 條"
+     ],
+     "articleMatch": "沒動到這幾條",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -2706,7 +2747,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法",
@@ -2718,21 +2759,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 9,
+     "level": "高",
+     "changeCount": 10,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -3359,7 +3402,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法"
    ],
@@ -3368,21 +3411,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 9,
+     "level": "高",
+     "changeCount": 10,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     }
    ]
   },
@@ -4615,9 +4660,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "低",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "低",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 31 條"
+     ],
+     "articleMatch": "沒動到這幾條",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -4662,9 +4727,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "低",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "低",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 32 條"
+     ],
+     "articleMatch": "沒動到這幾條",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -5277,9 +5362,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -6071,9 +6174,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -6476,7 +6597,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -6486,21 +6607,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 8,
+     "level": "高",
+     "changeCount": 9,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -8551,9 +8674,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -9568,12 +9709,13 @@
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "低",
-     "changeCount": 4,
+     "changeCount": 5,
      "lastChange": "修正",
      "citedArticles": [
       "第 38 條"
@@ -10187,9 +10329,36 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "高",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 11 條"
+     ],
+     "articleMatch": "命中",
+     "matchedArticles": [
+      {
+       "article": "第 11 條",
+       "modifiedAt": [
+        "114-04-25"
+       ]
+      }
+     ]
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -11026,9 +11195,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -13099,6 +13286,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -13107,7 +13296,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -13428,6 +13617,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -13436,7 +13627,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -13749,6 +13940,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -13757,7 +13950,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -13901,6 +14094,8 @@
    "level": "中",
    "laws": [
     "社會秩序維護法",
+    "警察人員人事條例",
+    "道路交通管理處罰條例",
     "集會遊行法"
    ],
    "detail": [
@@ -13908,6 +14103,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -13916,7 +14113,45 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
+     "changeCount": 6,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "107-06-06",
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
      "changeCount": 4,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 20,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -14258,6 +14493,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -14266,7 +14503,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -14325,6 +14562,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -14333,7 +14572,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -14637,6 +14876,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -14645,7 +14886,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -14705,6 +14946,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -14713,7 +14956,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -14918,6 +15161,8 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "105-05-25",
+      "105-06-01",
       "108-12-31",
       "110-01-20",
       "110-05-26",
@@ -14926,7 +15171,7 @@
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 4,
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -16879,7 +17124,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "槍砲彈藥刀械管制條例",
@@ -16892,21 +17137,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 24,
+     "level": "高",
+     "changeCount": 25,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "槍砲彈藥刀械管制條例",
@@ -17536,7 +17783,6 @@
      "changeCount": 1,
      "lastChange": "修正",
      "citedArticles": [
-      "第 2 條",
       "第 11 條"
      ],
      "articleMatch": "命中",
@@ -18300,6 +18546,7 @@
    "level": "中",
    "laws": [
     "社會秩序維護法",
+    "道路交通管理處罰條例",
     "集會遊行法"
    ],
    "detail": [
@@ -18315,6 +18562,26 @@
      "matched": "名稱",
      "level": "中",
      "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 13,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -18927,7 +19194,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "低",
+   "level": "中",
    "laws": [
     "社會秩序維護法"
    ],
@@ -18942,13 +19209,11 @@
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "低",
+     "level": "中",
      "changeCount": 3,
      "lastChange": "修正",
-     "citedArticles": [
-      "第 8 條"
-     ],
-     "articleMatch": "沒動到這幾條",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
      "matchedArticles": []
     }
    ]
@@ -19161,7 +19426,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -19171,21 +19436,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 16,
+     "level": "高",
+     "changeCount": 17,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -19787,12 +20054,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20020,12 +20288,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20243,6 +20512,7 @@
    "level": "中",
    "laws": [
     "槍砲彈藥刀械管制條例",
+    "警察人員人事條例",
     "警械使用條例"
    ],
    "detail": [
@@ -20256,6 +20526,22 @@
      "matched": "名稱",
      "level": "中",
      "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20388,12 +20674,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20781,12 +21068,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20846,12 +21134,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -20911,12 +21200,13 @@
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
      "modifiedAfter": [
+      "110-05-26",
       "114-06-11"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -21551,31 +21841,34 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
-    "社會秩序維護法"
+    "社會秩序維護法",
+    "道路交通管理處罰條例"
    ],
    "detail": [
     {
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 9,
+     "level": "高",
+     "changeCount": 10,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -21587,6 +21880,26 @@
      "matched": "名稱",
      "level": "中",
      "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 6,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -22923,7 +23236,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -22933,21 +23246,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 9,
+     "level": "高",
+     "changeCount": 10,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -25065,12 +25380,13 @@
      "law": "個人資料保護法",
      "lawCode": "personal-data-protection-act",
      "modifiedAfter": [
+      "112-05-31",
       "114-11-11"
      ],
      "abandoned": false,
      "matched": "關鍵詞",
      "level": "中",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -25491,7 +25807,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -25501,21 +25817,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 7,
+     "level": "高",
+     "changeCount": 9,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -25936,9 +26254,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -26978,9 +27314,6 @@
      "changeCount": 1,
      "lastChange": "修正",
      "citedArticles": [
-      "第 11 條",
-      "第 14 條",
-      "第 15 條",
       "第 68 條"
      ],
      "articleMatch": "沒動到這幾條",
@@ -29163,7 +29496,8 @@
   "staleRisk": {
    "level": "中",
    "laws": [
-    "社會秩序維護法"
+    "社會秩序維護法",
+    "道路交通管理處罰條例"
    ],
    "detail": [
     {
@@ -29176,6 +29510,24 @@
      "matched": "名稱",
      "level": "中",
      "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 4,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -30478,12 +30830,13 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "低",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [
       "第 168 條"
@@ -30919,12 +31272,13 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "低",
-     "changeCount": 1,
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [
       "第 140 條"
@@ -31360,9 +31714,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -31890,23 +32262,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "高",
-     "changeCount": 40,
+     "changeCount": 41,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
      "matchedArticles": [],
      "manual": true,
-     "manualReason": "廢除連續犯、牽連犯與常業犯，改採一罪一罰；同時大修易科罰金、累犯、數罪併罰與保安處分。95 年以前的罪數與論罪科刑題目答案多半已經不對"
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -32245,23 +32617,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "關鍵詞",
      "level": "中",
-     "changeCount": 40,
+     "changeCount": 41,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
      "matchedArticles": [],
      "manual": true,
-     "manualReason": "廢除連續犯、牽連犯與常業犯，改採一罪一罰；同時大修易科罰金、累犯、數罪併罰與保安處分。95 年以前的罪數與論罪科刑題目答案多半已經不對"
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -34424,23 +34796,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "高",
-     "changeCount": 40,
+     "changeCount": 41,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
      "matchedArticles": [],
      "manual": true,
-     "manualReason": "廢除連續犯、牽連犯與常業犯，改採一罪一罰；同時大修易科罰金、累犯、數罪併罰與保安處分。95 年以前的罪數與論罪科刑題目答案多半已經不對"
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -39497,7 +39869,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "槍砲彈藥刀械管制條例",
@@ -39510,21 +39882,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 39,
+     "level": "高",
+     "changeCount": 40,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "槍砲彈藥刀械管制條例",
@@ -42279,7 +42653,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -42289,21 +42663,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 38,
+     "level": "高",
+     "changeCount": 39,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -44520,7 +44896,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "槍砲彈藥刀械管制條例",
@@ -44532,21 +44908,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
+     "level": "高",
      "changeCount": 37,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "槍砲彈藥刀械管制條例",
@@ -45413,7 +45791,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -45423,21 +45801,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
+     "level": "高",
      "changeCount": 37,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -48352,17 +48732,17 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "高",
-     "changeCount": 34,
+     "changeCount": 35,
      "lastChange": "修正",
      "citedArticles": [
       "第 38 條"
@@ -48375,7 +48755,9 @@
         "104-12-30"
        ]
       }
-     ]
+     ],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -48437,7 +48819,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "低",
+   "level": "中",
    "laws": [
     "社會秩序維護法"
    ],
@@ -48455,13 +48837,11 @@
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "低",
+     "level": "中",
      "changeCount": 7,
      "lastChange": "修正",
-     "citedArticles": [
-      "第 8 條"
-     ],
-     "articleMatch": "沒動到這幾條",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
      "matchedArticles": []
     }
    ]
@@ -48508,7 +48888,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "槍砲彈藥刀械管制條例",
@@ -48520,21 +48900,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 34,
+     "level": "高",
+     "changeCount": 35,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "槍砲彈藥刀械管制條例",
@@ -49131,9 +49513,28 @@
   "staleRisk": {
    "level": "中",
    "laws": [
+    "警察人員人事條例",
     "警察職權行使法"
    ],
    "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "107-06-06",
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 4,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
     {
      "law": "警察職權行使法",
      "lawCode": "police-power-exercise-act",
@@ -49608,9 +50009,10 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "低",
+   "level": "中",
    "laws": [
-    "公務人員行政中立法"
+    "公務人員行政中立法",
+    "警察人員人事條例"
    ],
    "detail": [
     {
@@ -49623,6 +50025,24 @@
      "matched": "關鍵詞",
      "level": "低",
      "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "107-06-06",
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 4,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -50345,9 +50765,25 @@
   "staleRisk": {
    "level": "中",
    "laws": [
+    "國家賠償法",
     "社會秩序維護法"
    ],
    "detail": [
+    {
+     "law": "國家賠償法",
+     "lawCode": "state-compensation-act",
+     "modifiedAfter": [
+      "108-12-18"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "低",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
     {
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
@@ -53456,9 +53892,41 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "高",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 24,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 24 條"
+     ],
+     "articleMatch": "命中",
+     "matchedArticles": [
+      {
+       "article": "第 24 條",
+       "modifiedAt": [
+        "112-05-03"
+       ]
+      }
+     ]
+    }
+   ]
   },
   "language": "zh",
   "oldQuestion": true,
@@ -53737,12 +54205,12 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
@@ -53761,7 +54229,9 @@
         "108-05-29"
        ]
       }
-     ]
+     ],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "警察職權行使法",
@@ -54565,9 +55035,30 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "107-06-06",
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 4,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "oldQuestion": true,
@@ -57139,9 +57630,7 @@
      "changeCount": 1,
      "lastChange": "修正",
      "citedArticles": [
-      "第 8 條",
-      "第 14 條",
-      "第 23 條"
+      "第 8 條"
      ],
      "articleMatch": "沒動到這幾條",
      "matchedArticles": []
@@ -59772,9 +60261,25 @@
   "staleRisk": {
    "level": "中",
    "laws": [
+    "國家賠償法",
     "社會秩序維護法"
    ],
    "detail": [
+    {
+     "law": "國家賠償法",
+     "lawCode": "state-compensation-act",
+     "modifiedAfter": [
+      "108-12-18"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "低",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
     {
      "law": "社會秩序維護法",
      "lawCode": "social-order-maintenance-act",
@@ -59964,9 +60469,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -60009,9 +60534,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -60283,7 +60828,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -60293,21 +60838,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
+     "level": "高",
      "changeCount": 23,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -60872,9 +61419,10 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "低",
+   "level": "高",
    "laws": [
     "社會秩序維護法",
+    "警察人員人事條例",
     "集會遊行法"
    ],
    "detail": [
@@ -60897,6 +61445,32 @@
      ],
      "articleMatch": "沒動到這幾條",
      "matchedArticles": []
+    },
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 11 條"
+     ],
+     "articleMatch": "命中",
+     "matchedArticles": [
+      {
+       "article": "第 11 條",
+       "modifiedAt": [
+        "114-04-25"
+       ]
+      }
+     ]
     },
     {
      "law": "集會遊行法",
@@ -61185,9 +61759,27 @@
   "staleRisk": {
    "level": "中",
    "laws": [
+    "警察人員人事條例",
     "警械使用條例"
    ],
    "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    },
     {
      "law": "警械使用條例",
      "lawCode": "police-weapon-use-act",
@@ -61462,13 +62054,9 @@
      "changeCount": 1,
      "lastChange": "修正",
      "citedArticles": [
-      "第 7 條",
       "第 8 條",
       "第 9 條",
-      "第 11 條",
-      "第 12 條",
-      "第 22 條",
-      "第 23 條"
+      "第 12 條"
      ],
      "articleMatch": "沒動到這幾條",
      "matchedArticles": []
@@ -61911,9 +62499,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -61998,7 +62606,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -62008,21 +62616,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 20,
+     "level": "高",
+     "changeCount": 21,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -62755,7 +63365,6 @@
      "changeCount": 3,
      "lastChange": "修正",
      "citedArticles": [
-      "第 7 條",
       "第 80 條",
       "第 89 條"
      ],
@@ -63454,9 +64063,29 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "110-01-13",
+      "110-12-22",
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -63716,26 +64345,49 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
-    "中華民國刑法"
+    "中華民國刑法",
+    "道路交通管理處罰條例"
    ],
    "detail": [
     {
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 17,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
+    },
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
      ],
      "abandoned": false,
      "matched": "名稱",
      "level": "中",
-     "changeCount": 16,
+     "changeCount": 12,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
@@ -63786,7 +64438,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -63796,21 +64448,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 16,
+     "level": "高",
+     "changeCount": 17,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -65222,7 +65876,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法",
     "社會秩序維護法"
@@ -65232,21 +65886,23 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "113-06-24",
       "113-07-31",
       "114-05-28",
       "114-08-01",
       "115-03-13",
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 9,
+     "level": "高",
+     "changeCount": 10,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     },
     {
      "law": "社會秩序維護法",
@@ -65430,9 +66086,27 @@
   "revised": true,
   "revisionNote": "第5題答Ａ或Ｂ或Ｃ者均給分",
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -67954,9 +68628,30 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 4,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -68226,9 +68921,27 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "中",
+   "laws": [
+    "警察人員人事條例"
+   ],
+   "detail": [
+    {
+     "law": "警察人員人事條例",
+     "lawCode": "police-personnel-act",
+     "modifiedAfter": [
+      "114-04-25"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "中",
+     "changeCount": 1,
+     "lastChange": "修正",
+     "citedArticles": [],
+     "articleMatch": "題目沒寫條號",
+     "matchedArticles": []
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -69894,37 +70607,9 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "高",
-   "laws": [
-    "社會秩序維護法"
-   ],
-   "detail": [
-    {
-     "law": "社會秩序維護法",
-     "lawCode": "social-order-maintenance-act",
-     "modifiedAfter": [
-      "114-06-11"
-     ],
-     "abandoned": false,
-     "matched": "名稱",
-     "level": "高",
-     "changeCount": 1,
-     "lastChange": "修正",
-     "citedArticles": [
-      "第 80 條",
-      "第 89 條"
-     ],
-     "articleMatch": "命中",
-     "matchedArticles": [
-      {
-       "article": "第 89 條",
-       "modifiedAt": [
-        "114-06-11"
-       ]
-      }
-     ]
-    }
-   ]
+   "level": "無",
+   "laws": [],
+   "detail": []
   },
   "language": "zh",
   "sourceRef": {
@@ -70647,7 +71332,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法"
    ],
@@ -70656,16 +71341,19 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 1,
+     "level": "高",
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     }
    ]
   },
@@ -70755,7 +71443,7 @@
   ],
   "revised": false,
   "staleRisk": {
-   "level": "中",
+   "level": "高",
    "laws": [
     "中華民國刑法"
    ],
@@ -70764,16 +71452,19 @@
      "law": "中華民國刑法",
      "lawCode": "criminal-code",
      "modifiedAfter": [
-      "115-07-22"
+      "115-07-22",
+      "115-11-20"
      ],
      "abandoned": false,
      "matched": "名稱",
-     "level": "中",
-     "changeCount": 1,
+     "level": "高",
+     "changeCount": 2,
      "lastChange": "修正",
      "citedArticles": [],
      "articleMatch": "題目沒寫條號",
-     "matchedArticles": []
+     "matchedArticles": [],
+     "manual": true,
+     "manualReason": "第 185 條之 3（不能安全駕駛）整條重組：原本酒駕與毒駕同在第 1 項、刑度相同，現在**拆成兩項、毒駕明顯加重**——第 1 項酒駕維持 3 年以下、併科 30 萬元以下；第 2 項毒駕提高到 6 月以上 5 年以下、併科 50 萬元以下。致死傷也分開：犯第 1 項致死 3 年以上 10 年以下、致重傷 1 年以上 7 年以下；犯第 2 項致死 7 年以上、致重傷 5 年以上 12 年以下。另外新增十年內再犯的加重規定（第 5、6 項），其中再犯毒駕致死最重可處死刑。115 年 11 月以前考的毒駕題目，刑度與項款都已經不對；考酒駕第 1 項第 1 款（每公升 0.25 毫克）的那些還是對的"
     }
    ]
   },

@@ -850,9 +850,51 @@
   "points": 20,
   "stem": "警察機關於執行取締危險駕車勤務中，經執勤人員現場錄影蒐證後，對於駕駛人違反道路交通管理處罰條例第43條及第21條第1項第1款者，該項違法（規）之駕駛人應如何處理？（10分）對於現場之違規車輛又應如何處置？（10分）請敘述之。",
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "高",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "112-05-03",
+      "113-05-29",
+      "114-05-28",
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 20,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 21 條",
+      "第 43 條"
+     ],
+     "articleMatch": "命中",
+     "matchedArticles": [
+      {
+       "article": "第 21 條",
+       "modifiedAt": [
+        "112-05-03",
+        "114-11-19",
+        "115-08-17"
+       ]
+      },
+      {
+       "article": "第 43 條",
+       "modifiedAt": [
+        "110-01-20",
+        "112-05-03"
+       ]
+      }
+     ]
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
@@ -1857,9 +1899,39 @@
   "points": 20,
   "stem": "你是派出所所長，帶班巡邏獲報轄內有酒駕事故發生，到達現場後對肇事駕駛人進行酒測，依所測得吐氣酒精濃度值結果，酒駕肇事駕駛人移送法辦原則為何？（10分）另因應憲法法庭111年憲判字第1號判決，就道路交通管理處罰條例第35條第5項，有關對汽車肇事駕駛人強制實施血液或其他檢體之採樣及測試檢定，宣告違憲，現階段若汽車駕駛人肇事拒絕接受或無法實施吐氣酒精濃度測試之檢定，內政部警政署對血液酒精濃度測試之規定為何？（10分）",
   "staleRisk": {
-   "level": "無",
-   "laws": [],
-   "detail": []
+   "level": "高",
+   "laws": [
+    "道路交通管理處罰條例"
+   ],
+   "detail": [
+    {
+     "law": "道路交通管理處罰條例",
+     "lawCode": "road-traffic-management-act",
+     "modifiedAfter": [
+      "114-11-19",
+      "115-01-14",
+      "115-08-17"
+     ],
+     "abandoned": false,
+     "matched": "名稱",
+     "level": "高",
+     "changeCount": 3,
+     "lastChange": "修正",
+     "citedArticles": [
+      "第 35 條"
+     ],
+     "articleMatch": "命中",
+     "matchedArticles": [
+      {
+       "article": "第 35 條",
+       "modifiedAt": [
+        "114-11-19",
+        "115-08-17"
+       ]
+      }
+     ]
+    }
+   ]
   },
   "language": "zh",
   "sourceRef": {
