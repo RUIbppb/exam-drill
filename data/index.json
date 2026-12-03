@@ -1,5 +1,5 @@
 {
- "version": "build-1dc9f642a11a",
+ "version": "build-df3629989cbc",
  "maker": "製作人Rui",
  "note": "由 建置/建置題庫.py 產生，請勿手動修改",
  "lawDataSource": "法條時效判定之法規沿革資料來源：全國法規資料庫（法務部） https://law.moj.gov.tw/",
@@ -2285,7 +2285,7 @@
   "cinv": 61,
   "clawp": 2,
   "forens": 1,
-  "plaw": 296
+  "plaw": 351
  },
  "contentFixedIds": [
   "cpu-113-chconst-02",
