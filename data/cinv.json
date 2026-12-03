@@ -14333,12 +14333,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "財產犯罪",
-   "人身犯罪"
+   "犯罪心理學"
   ],
   "topicDetails": [
-   "恐嚇取財與擄人勒贖",
-   "殺人罪"
+   "人格與心理病態"
   ]
  },
  {
@@ -15057,10 +15055,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "毒品與槍砲"
+   "犯罪心理學"
   ],
   "topicDetails": [
-   "施用毒品的處理"
+   "人格與心理病態"
   ]
  },
  {
@@ -15145,12 +15143,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "拘提逮捕與通緝",
-   "偵訊與訪談技巧",
    "犯罪心理學"
   ],
   "topicDetails": [
-   "犯罪剖繪與犯罪心理"
+   "犯罪剖繪"
   ]
  },
  {
@@ -15194,13 +15190,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "罪責與刑罰",
-   "偵查原則與偵查不公開",
-   "偵訊與訪談技巧",
    "犯罪心理學"
   ],
   "topicDetails": [
-   "犯罪剖繪與犯罪心理"
+   "犯罪剖繪"
   ]
  },
  {
@@ -15267,12 +15260,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "競合與罪數",
-   "偵訊與訪談技巧"
+   "犯罪心理學"
   ],
   "topicDetails": [
-   "廢除前的連續犯與牽連犯",
-   "犯罪剖繪與犯罪心理"
+   "犯罪剖繪"
   ]
  },
  {
@@ -15315,10 +15306,10 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "生物跡證與DNA"
+   "犯罪心理學"
   ],
   "topicDetails": [
-   "血跡與體液檢驗"
+   "犯罪剖繪"
   ]
  },
  {
@@ -15550,11 +15541,9 @@
    "answerUrl": "https://www.cpu.edu.tw/p/412-1000-260.php"
   },
   "topics": [
-   "人身犯罪"
+   "犯罪心理學"
   ],
-  "topicDetails": [
-   "傷害罪"
-  ]
+  "topicDetails": []
  },
  {
   "id": "cpu2-114-cinv-32",
@@ -48215,13 +48204,9 @@
    "answerUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=503&s=1204&q=1"
   },
   "topics": [
-   "公共危險與交通犯罪",
-   "搜索與扣押",
    "身分查證與臨檢"
   ],
   "topicDetails": [
-   "酒駕與不能安全駕駛",
-   "查證身分的要件",
    "攔停與帶往"
   ]
  },
@@ -48305,11 +48290,10 @@
    "answerUrl": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=114060&c=503&s=1204&q=1"
   },
   "topics": [
-   "搜索與扣押",
-   "身分查證與臨檢"
+   "刑案現場處理"
   ],
   "topicDetails": [
-   "治安顧慮人口查訪"
+   "現場勘察與重建"
   ]
  },
  {
